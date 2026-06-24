@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_margin="5dp"
+    android:background="@drawable/bg_card_vibe"
+    android:elevation="4dp">
+
+    <!-- Image Area -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="160dp">
+
+        <ImageView
+            android:id="@+id/imgProduct"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_product_media"
+            android:padding="18dp"
+            android:scaleType="centerInside"
+            android:contentDescription="Product Image"/>
+
+        <!-- Wishlist Heart Button -->
+        <TextView
+            android:id="@+id/tvWishlistHeart"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_gravity="top|end"
+            android:layout_margin="8dp"
+            android:background="@drawable/bg_button_secondary"
+            android:contentDescription="Wishlist"
+            android:gravity="center"
+            android:text="♡"
+            android:textColor="@color/vibe_coral"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:elevation="2dp"/>
+
+    </FrameLayout>
+
+    <!-- Info Area -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="12dp">
+
+        <TextView
+            android:id="@+id/tvProductName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Product Name"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textColor="@color/vibe_ink"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:lineSpacingExtra="2dp"/>
+
+        <TextView
+            android:id="@+id/tvProductPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="$0.00"
+            android:textSize="15sp"
+            android:textColor="@color/vibe_coral"
+            android:textStyle="bold"
+            android:layout_marginTop="6dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

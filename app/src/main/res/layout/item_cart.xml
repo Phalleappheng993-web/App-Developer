@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:layout_marginVertical="6dp"
+    android:background="@drawable/bg_card_vibe"
+    android:elevation="2dp"
+    android:gravity="center_vertical">
+
+    <ImageView
+        android:id="@+id/imgCartProduct"
+        android:layout_width="76dp"
+        android:layout_height="76dp"
+        android:background="@drawable/bg_product_media"
+        android:padding="8dp"
+        android:scaleType="centerInside"
+        android:src="@android:drawable/ic_menu_gallery"
+        android:contentDescription="@string/cart_item_image" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_marginStart="12dp">
+
+        <TextView
+            android:id="@+id/tvCartProductName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Product Name"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/vibe_ink" />
+
+        <TextView
+            android:id="@+id/tvCartProductPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="$0.00"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="@color/vibe_coral"
+            android:layout_marginTop="4dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="@drawable/bg_quantity_pill"
+        android:padding="2dp"
+        android:layout_marginEnd="8dp">
+
+        <ImageButton
+            android:id="@+id/btnMinusQuantity"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/ic_minus"
+            android:background="@drawable/bg_button_secondary"
+            android:contentDescription="@string/decrease_quantity"
+            app:tint="@color/vibe_ink" />
+
+        <TextView
+            android:id="@+id/tvCartQuantity"
+            android:layout_width="40dp"
+            android:layout_height="wrap_content"
+            android:text="1"
+            android:gravity="center"
+            android:textSize="16sp"
+            android:textColor="@color/vibe_ink"
+            android:textStyle="bold" />
+
+        <ImageButton
+            android:id="@+id/btnPlusQuantity"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/ic_plus"
+            android:background="@drawable/bg_button_lime"
+            android:contentDescription="@string/increase_quantity"
+            app:tint="@color/vibe_ink" />
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/btnDeleteCartItem"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:src="@drawable/ic_delete"
+        android:background="@drawable/bg_button_secondary"
+        android:contentDescription="@string/delete_item"
+        app:tint="@color/vibe_coral" />
+
+</LinearLayout>

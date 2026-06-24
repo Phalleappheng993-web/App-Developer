@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@drawable/bg_app_canvas">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <ImageView
+            android:id="@+id/imgProductDetail"
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
+            android:background="@drawable/bg_product_media"
+            android:padding="24dp"
+            android:scaleType="centerInside"
+            android:layout_marginBottom="18dp"
+            android:contentDescription="Detail Image"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_chip_coral"
+            android:paddingStart="12dp"
+            android:paddingTop="6dp"
+            android:paddingEnd="12dp"
+            android:paddingBottom="6dp"
+            android:text="LIMITED DROP"
+            android:textColor="@android:color/white"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvProductDetailName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Product Title"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/vibe_ink"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvProductDetailPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="$0.00"
+            android:textSize="24sp"
+            android:textColor="@color/vibe_coral"
+            android:textStyle="bold"
+            android:layout_marginBottom="18dp"/>
+
+        <Button
+            android:id="@+id/btnWishlistDetail"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/bg_button_secondary"
+            android:backgroundTint="@null"
+            android:text="Add to Wishlist"
+            android:textColor="@color/vibe_ink"
+            android:textStyle="bold"
+            android:layout_marginBottom="18dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Why it hits"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="@color/vibe_ink"
+            android:layout_marginBottom="6dp"/>
+
+        <TextView
+            android:id="@+id/tvProductDetailDesc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Product Description goes here."
+            android:textSize="15sp"
+            android:textColor="@color/vibe_muted"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="28dp"/>
+
+        <TextView
+            android:id="@+id/tvReviewSummary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Reviews: No ratings yet"
+            android:textColor="@color/vibe_ink"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <RatingBar
+            android:id="@+id/ratingProduct"
+            style="?android:attr/ratingBarStyleSmall"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:isIndicator="false"
+            android:numStars="5"
+            android:rating="5"
+            android:stepSize="1"
+            android:layout_marginBottom="10dp" />
+
+        <EditText
+            android:id="@+id/etReviewComment"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/bg_input_vibe"
+            android:hint="Leave a quick review"
+            android:inputType="textCapSentences"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btnSubmitReview"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/bg_button_coral"
+            android:backgroundTint="@null"
+            android:text="Post Review"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvReviewList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Be the first to review this product."
+            android:textColor="@color/vibe_muted"
+            android:textSize="14sp"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="24dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+
+        <Button
+            android:id="@+id/btnAddToCart"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="Add to Cart"
+            android:background="@drawable/bg_button_lime"
+            android:backgroundTint="@null"
+            android:textColor="@color/vibe_ink"
+            android:textStyle="bold"
+            android:textSize="16sp"/>
+
+        <Button
+            android:id="@+id/btnViewCart"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="10dp"
+            android:text="View Cart"
+            android:background="@drawable/bg_button_primary"
+            android:backgroundTint="@null"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="16sp"/>
+
+        <Button
+            android:id="@+id/btnContinueShopping"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="10dp"
+            android:text="Continue Shopping"
+            android:background="@drawable/bg_button_secondary"
+            android:backgroundTint="@null"
+            android:textColor="@color/vibe_ink"
+            android:textStyle="bold"
+            android:textSize="16sp"/>
+    </LinearLayout>
+</ScrollView>

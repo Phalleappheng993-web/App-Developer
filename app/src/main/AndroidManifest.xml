@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ECommerceShoppingApp">
+
+        <!-- Auth -->
+        <activity
+            android:name=".auth.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".auth.RegisterActivity"
+            android:exported="false" />
+
+        <!-- User Screens -->
+        <activity
+            android:name=".user.MainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".user.ProductDetailActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".user.CartActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".user.CheckoutActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".user.OrderHistoryActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".user.ProfileActivity"
+            android:exported="false" />
+
+        <!-- Admin Screens -->
+        <activity
+            android:name=".admin.DashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".admin.ProductManagementActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".admin.OrderManagementActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".admin.UserManagementActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>
+<!-- Admin
+Email:  admin@shop.com
+Password: admin123
+-->
+<!-- Customer
+name:P
+email:P12@gmail.om
+pw:P121212
+-->

@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/vibe_canvas">
+
+    <!-- Top Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_button_primary"
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="52dp"
+        android:paddingBottom="24dp">
+
+        <!-- Top Row: Logo + Icons -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="44dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:text="DROP"
+                android:textColor="@color/vibe_lime"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.05"/>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:orientation="horizontal">
+
+                <ImageButton
+                    android:id="@+id/btnOrderHistoryHeader"
+                    android:layout_width="38dp"
+                    android:layout_height="38dp"
+                    android:layout_marginEnd="6dp"
+                    android:background="@drawable/bg_action_circle"
+                    android:contentDescription="History"
+                    android:padding="9dp"
+                    android:src="@android:drawable/ic_menu_recent_history"
+                    app:tint="@android:color/white"/>
+
+                <ImageButton
+                    android:id="@+id/btnProfileHeader"
+                    android:layout_width="38dp"
+                    android:layout_height="38dp"
+                    android:layout_marginEnd="6dp"
+                    android:background="@drawable/bg_action_circle"
+                    android:contentDescription="Profile"
+                    android:padding="9dp"
+                    android:src="@android:drawable/ic_menu_myplaces"
+                    app:tint="@android:color/white"/>
+
+                <ImageButton
+                    android:id="@+id/btnThemeHeader"
+                    android:layout_width="38dp"
+                    android:layout_height="38dp"
+                    android:layout_marginEnd="6dp"
+                    android:background="@drawable/bg_action_circle"
+                    android:contentDescription="Theme"
+                    android:padding="9dp"
+                    android:src="@android:drawable/ic_menu_manage"
+                    app:tint="@android:color/white"/>
+
+                <ImageButton
+                    android:id="@+id/btnCartHeader"
+                    android:layout_width="38dp"
+                    android:layout_height="38dp"
+                    android:layout_marginEnd="6dp"
+                    android:background="@drawable/bg_action_circle"
+                    android:contentDescription="Cart"
+                    android:padding="9dp"
+                    android:src="@android:drawable/ic_input_add"
+                    app:tint="@android:color/white"/>
+
+                <ImageButton
+                    android:id="@+id/btnLogoutHeader"
+                    android:layout_width="38dp"
+                    android:layout_height="38dp"
+                    android:background="@drawable/bg_action_circle"
+                    android:contentDescription="Logout"
+                    android:padding="9dp"
+                    android:src="@android:drawable/ic_lock_power_off"
+                    app:tint="@android:color/white"/>
+
+            </LinearLayout>
+        </RelativeLayout>
+
+        <!-- Hero Text -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Fresh picks for your\nnext main character\nmoment."
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:lineSpacingExtra="2dp"/>
+
+        <!-- Chip + Countdown Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="14dp"
+            android:gravity="center_vertical">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_chip_lime"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:paddingTop="6dp"
+                android:paddingBottom="6dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="NEW SEASON EDIT"
+                    android:textColor="@color/vibe_ink"
+                    android:textSize="11sp"
+                    android:textStyle="bold"/>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvFlashCountdown"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:text="⏱ 30:00"
+                android:textColor="@color/vibe_lime"
+                android:textSize="13sp"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+
+        <!-- AI Recommendation -->
+        <TextView
+            android:id="@+id/tvAiRecommendation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="✨ AI pick for you: Explore the newest drop."
+            android:textColor="#CCFFFFFF"
+            android:textSize="12sp"/>
+
+    </LinearLayout>
+
+    <!-- Product Grid -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvProducts"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="24dp"/>
+
+</LinearLayout>

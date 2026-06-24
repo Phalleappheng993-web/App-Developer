@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="vibe_ink">#101114</color>
+    <color name="vibe_muted">#6B7280</color>
+    <color name="vibe_surface">#FFFFFF</color>
+    <color name="vibe_canvas">#F6F7FB</color>
+    <color name="vibe_canvas_start">#F9FBFF</color>
+    <color name="vibe_canvas_center">#F4FFF8</color>
+    <color name="vibe_canvas_end">#FFF7FA</color>
+    <color name="vibe_media_start">#EEF4FF</color>
+    <color name="vibe_media_end">#F2FFE3</color>
+    <color name="vibe_media_stroke">#DCE8FF</color>
+    <color name="vibe_secondary">#EEF2F7</color>
+    <color name="vibe_lime">#D7FF38</color>
+    <color name="vibe_coral">#FF4D6D</color>
+    <color name="vibe_blue">#3A86FF</color>
+    <color name="vibe_teal">#24D1B3</color>
+    <color name="vibe_yellow">#FFE45E</color>
+    <color name="vibe_line">#E8ECF3</color>
+    <color name="vibe_shadow">#22000000</color>
+</resources>

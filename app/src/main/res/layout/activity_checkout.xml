@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="18dp"
+    android:background="@drawable/bg_app_canvas">
+
+    <TextView
+        android:id="@+id/tvCheckoutTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Secure the drop"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/vibe_ink"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Final check before your haul heads out."
+        android:textSize="15sp"
+        android:textColor="@color/vibe_muted"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:id="@+id/tvCheckoutSuccessMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Order placed. Fit secured."
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:textColor="@color/vibe_ink"
+        android:background="@drawable/bg_success_soft"
+        android:padding="14dp"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"
+        android:visibility="gone"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Items in order"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/vibe_ink"
+        android:layout_marginBottom="8dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_card_vibe"
+        android:padding="12dp"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:id="@+id/tvCheckoutSummary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Loading items..."
+            android:textSize="15sp"
+            android:textColor="@color/vibe_ink"
+            android:lineSpacingExtra="4dp"/>
+    </ScrollView>
+
+    <TextView
+        android:id="@+id/tvCheckoutTotal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total Amount: $0.00"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/vibe_coral"
+        android:gravity="end"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/btnPlaceOrderConfirm"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:text="Place Order"
+        android:background="@drawable/bg_button_lime"
+        android:backgroundTint="@null"
+        android:textColor="@color/vibe_ink"
+        android:textStyle="bold"
+        android:textSize="16sp"/>
+
+    <Button
+        android:id="@+id/btnBackToCart"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_marginTop="10dp"
+        android:text="Back to Cart"
+        android:background="@drawable/bg_button_secondary"
+        android:backgroundTint="@null"
+        android:textColor="@color/vibe_ink"
+        android:textStyle="bold"
+        android:textSize="16sp"/>
+
+    <Button
+        android:id="@+id/btnViewOrderHistory"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_marginTop="10dp"
+        android:text="View Profile History"
+        android:background="@drawable/bg_button_primary"
+        android:backgroundTint="@null"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:visibility="gone"/>
+
+    <Button
+        android:id="@+id/btnContinueShoppingAfterOrder"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_marginTop="10dp"
+        android:text="Continue Shopping"
+        android:background="@drawable/bg_button_secondary"
+        android:backgroundTint="@null"
+        android:textColor="@color/vibe_ink"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:visibility="gone"/>
+</LinearLayout>
